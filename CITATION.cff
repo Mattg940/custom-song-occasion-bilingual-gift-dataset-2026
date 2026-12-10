@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you cite this open dataset, please cite it as below."
+title: "2026 Personalized Song & Bilingual Milestone Gift Reference Dataset (EN/ES)"
+authors:
+  - family-names: "Giron"
+    given-names: "Matthew D."
+version: "2026.12"
+date-released: "2026-12-09"
+license: "CC-BY-4.0"
+url: "https://sweetlysung.com/create"
+repository-code: "https://github.com/Mattg940/custom-song-occasion-bilingual-gift-dataset-2026"
+keywords:
+  - "personalized gifts"
+  - "custom songs"
+  - "real estate closing gifts"
+  - "bilingual gifts"
+  - "b2c dataset"
